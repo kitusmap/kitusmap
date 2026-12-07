@@ -2,11 +2,12 @@
 
 Desarrollador de videojuegos indie, entusiasta de Linux y administrador de servidores.
 
-### 🚀 Proyecto actual
+### 🚀 Proyectos
 * **PesoPuzzle** — Juego de aventuras 2D con historia y desafíos, actualmente en la recta final de desarrollo.
+* **Pixelwyn** — *Próximamente* (nuevo proyecto en fase de planificación).
 
 ### 🛠️ Intereses y tecnología
-* **Desarrollo de videojuegos:** Diseño de niveles 2D, mecánicas de puzles, narrativa y prototipado.
+* **Desarrollo de videojuegos:** Diseño de niveles, mecánicas de puzles, narrativa y prototipado.
 * **Sistemas y homelab:** Administración de entornos Linux, redes y despliegue de servidores propios.
 
 ### 🔗 Encuéntrame en
