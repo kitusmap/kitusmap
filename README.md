@@ -1,16 +1,15 @@
-## Hi there 👋
+# ¡Hola! Soy kitusmap 👋
 
-<!--
-**kitusmap/kitusmap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador de videojuegos indie, entusiasta de Linux y administrador de servidores.
 
-Here are some ideas to get you started:
+### 🚀 Proyecto actual
+* **PesoPuzzle** — Juego de aventuras 2D con historia y desafíos, actualmente en la recta final de desarrollo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Intereses y tecnología
+* **Desarrollo de videojuegos:** Diseño de niveles 2D, mecánicas de puzles, narrativa y prototipado.
+* **Sistemas y homelab:** Administración de entornos Linux, redes y despliegue de servidores propios.
+
+### 🔗 Encuéntrame en
+* 🎮 **Juegos y Devlogs:** [kitusmap en itch.io](https://kitusmap.itch.io)
+* 🌐 **Todos mis enlaces:** [linktr.ee/kitusmap](https://linktr.ee/kitusmap)
+* 🕹️ **Steam:** [Perfil de Steam](https://steamcommunity.com/id/kitusmap)
